@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bộ 100+ Đề Thi Toán 12 — SuperMath12</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="screen">
+        <header class="top-section">
+            <a class="learn-link" href="../learn/index.html" title="Quay lại Học bài">
+                <img src="contest/assets/images/turn-back.svg" class="learn-logo" alt="Quay lại">
+                <span>Học bài</span>
+            </a>
+            <h1>Kho 100+ Đề Thi Toán 12 &amp; Tốt Nghiệp THPT</h1>
+            <div class="header-right-tools">
+                <div id="exercise-auth-slot"></div>
+                <div id="exercise-theme-slot"></div>
+            </div>
+        </header>
+
+        <main class="page-wrap" style="max-width:1240px;margin:24px auto 60px;padding:0 20px;display:flex;flex-direction:column;gap:24px;">
+            <div id="resume-exam-slot"></div>
+
+            <section class="progress-dashboard" id="progress-dashboard">
+                <div class="dash-main">
+                    <div>
+                        <div class="dash-eyebrow">📊 Đánh giá tiến trình luyện đề (100+ Đề)</div>
+                        <h2 id="dash-rating">Chưa bắt đầu luyện đề</h2>
+                        <p id="dash-subtitle">Hãy chọn một đề thi bên dưới để bắt đầu đánh giá năng lực.</p>
+                    </div>
+                    <div class="dash-kpis">
+                        <div class="kpi-box"><div class="kpi-val" id="kpi-done">0 / 105</div><div class="kpi-lbl">Đề đã làm</div></div>
+                        <div class="kpi-box"><div class="kpi-val" id="kpi-avg">0.0</div><div class="kpi-lbl">Điểm trung bình</div></div>
+                        <div class="kpi-box"><div class="kpi-val" id="kpi-best">0.0</div><div class="kpi-lbl">Điểm cao nhất</div></div>
+                    </div>
+                </div>
+                <div class="dash-bars" id="dash-category-bars"></div>
+            </section>
+
+        <div class="main-grid" style="margin:0;max-width:none;padding:0;">
+            <section class="rules-container">
+                <h2>Chọn Đề Thi Trong Máy (100+ Đề Chuẩn)</h2>
+                <p class="introduction">
+                    Toàn bộ <strong>100+ đề thi Toán 12</strong> được lưu sẵn trực tiếp trong máy (chạy 100% offline), biên soạn theo đúng cấu trúc <strong>3 phần của Bộ GD&amp;ĐT (22 câu — 10,0 điểm)</strong>.
+                </p>
+
+                <!-- Quick Tool Navigation -->
+                <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px;">
+                    <a href="analytics/index.html" class="export-exam-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px; background: rgba(37, 99, 235, 0.1); border-color: #2563eb; color: #1d4ed8; font-weight: 700;">
+                        📊 Bảng Dự Đoán Điểm Thi
+                    </a>
+                    <a href="../learn/3d-lab/index.html" class="export-exam-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                        🧊 Lab 3D
+                    </a>
+                    <a href="../learn/graph-studio/index.html" class="export-exam-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                        📈 Đồ Thị Động
+                    </a>
+                    <a href="../guide/index.html" class="export-exam-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                        📘 Hướng Dẫn
+                    </a>
+                </div>
+
+                <div class="rule">
+                    <h3>1. Lọc theo kỳ thi &amp; Tìm kiếm đề</h3>
+                    <div class="scope-grid" id="scope-grid">
+                        <button type="button" class="scope-pill active" data-scope="all">Tất cả (100+)</button>
+                        <button type="button" class="scope-pill" data-scope="gk1">Giữa kỳ 1 (20+)</button>
+                        <button type="button" class="scope-pill" data-scope="ck1">Cuối kỳ 1 (20+)</button>
+                        <button type="button" class="scope-pill" data-scope="gk2">Giữa kỳ 2 (20+)</button>
+                        <button type="button" class="scope-pill" data-scope="ck2">Cuối kỳ 2 (20+)</button>
+                        <button type="button" class="scope-pill" data-scope="thpt">Ôn TN THPT (20+)</button>
+                    </div>
+
+                    <div class="exam-controls-row">
+                        <div class="exam-search-box">
+                            <span>🔍</span>
+                            <input id="examSearchInput" type="text" placeholder="Tìm mã đề, tên đề, nguồn...">
+                        </div>
+                        <div class="time-input-group">
+                            <label for="durationSelect">Thời gian:</label>
+                            <select id="durationSelect">
+                                <option value="default">Theo chuẩn đề (60 / 90p)</option>
+                                <option value="45">45 phút</option>
+                                <option value="60">60 phút</option>
+                                <option value="90">90 phút</option>
+                                <option value="120">120 phút</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rule">
+                    <h3>2. Danh sách đề thi (<span id="exam-count-label">105</span> đề)</h3>
+                    <div class="exam-catalog-list" id="exam-catalog-list"></div>
+                </div>
+            </section>
+
+            <aside class="right-column">
+                <section class="rules-container compact-card">
+                    <h2>Cấu trúc 3 Phần (10,0 điểm)</h2>
+                    <ul class="structure-list">
+                        <li><strong>Phần I — Nhiều lựa chọn:</strong> 12 câu × 0,25đ = <strong>3,0đ</strong></li>
+                        <li><strong>Phần II — Đúng / Sai:</strong> 4 câu (16 ý) = <strong>4,0đ</strong>
+                            <div class="diff-pills">
+                                <span class="diff-pill easy">1 ý: 0,1đ</span>
+                                <span class="diff-pill medium">2 ý: 0,25đ</span>
+                                <span class="diff-pill hard">3 ý: 0,5đ</span>
+                                <span class="diff-pill easy">4 ý: 1,0đ</span>
+                            </div>
+                        </li>
+                        <li><strong>Phần III — Trả lời ngắn:</strong> 6 câu × 0,5đ = <strong>3,0đ</strong></li>
+                    </ul>
+                </section>
+
+                <section class="history-exam">
+                    <h2>Lịch sử làm bài</h2>
+                    <div class="storage-exams"></div>
+                </section>
+            </aside>
+        </div>
+        </main>
+    </div>
+
+    <script src="../scripts/exam-exporter.js"></script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

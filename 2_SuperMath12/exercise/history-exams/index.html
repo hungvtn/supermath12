@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="app-id" content="toan12">
+    <title>Xem lại bài thi — SuperMath12</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="screen">
+        <header class="top-section">
+            <button type="button" class="turn-back" onclick="document.location.href = '../index.html';">
+                <img src="../contest/assets/images/turn-back.svg" alt="Quay lại">
+                <span>Quay lại</span>
+            </button>
+            <div class="point time"></div>
+            <div id="history-theme-slot"></div>
+        </header>
+        <main class="exam">
+            <div class="part-title">Thông tin bài thi</div>
+            <div class="info-card">
+                <div class="name-exam"></div>
+                <div class="time-exam"></div>
+            </div>
+
+            <div class="part-title">Phần I. Trắc nghiệm nhiều lựa chọn (12 câu × 0,25đ = 3,0 điểm)</div>
+            <div class="multiple-choice"></div>
+
+            <div class="part-title">Phần II. Trắc nghiệm Đúng / Sai (4 câu × 1,0đ = 4,0 điểm)</div>
+            <div class="true-false-part"></div>
+
+            <div class="part2-title">Phần III. Trắc nghiệm trả lời ngắn (6 câu × 0,5đ = 3,0 điểm)</div>
+            <div class="constructed-response"></div>
+        </main>
+    </div>
+
+    <script type="module" src="../../scripts/theme-manager.js"></script>
+    <script type="module" src="history-exam.js"></script>
+</body>
+</html>
